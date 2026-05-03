@@ -141,3 +141,77 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Claude Code local settings (per-developer; share via .claude/settings.json instead)
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE / editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+*.swp
+*.swo
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Native iOS
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Native Android
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+*.keystore
+!debug.keystore
+*.hprof
+
+# Metro bundler
+.metro-health-check*
+
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/blob-report/
+
+# Vitest
+.vitest-cache/
+
+# Supabase CLI
+**/supabase/.branches/
+**/supabase/.temp/
+supabase/.env
+
+# Vercel
+.vercel
+
+# Sentry
+.sentryclirc
+
+# Turborepo
+.turbo
+
+# Local task scratchpads (per-developer working notes)
+tasks/todo.md
